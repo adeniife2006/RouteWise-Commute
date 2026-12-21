@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3003';
+const API_URL = 'https://routewise-commute-kgn2.onrender.com';
 
 // Retrieve the login token when the page loads.
 let token = localStorage.getItem('routewiseToken');
