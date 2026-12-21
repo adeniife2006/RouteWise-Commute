@@ -452,7 +452,7 @@ The application is deployed using GitHub Pages and Render.
 The frontend is hosted on GitHub Pages.
 
 **Live Website:**  
-https://adenifie2006.github.io/RouteWise-Commute/
+https://adeniife2006.github.io/RouteWise-Commute/
 
 ### Backend Deployment
 
