@@ -517,7 +517,7 @@ The project also provides a foundation for future improvements, such as interact
 **Developed as part of the CS3139 Web Technology course at Academic City University.**
 
 GitHub Repository:  
-https://github.com/adeniife2006/RouteWise-Commute/settings/pages
+https://github.com/adeniife2006/RouteWise-Commute
 
 Live Application:
 https://adeniife2006.github.io/RouteWise-Commute/
