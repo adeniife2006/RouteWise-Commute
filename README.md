@@ -352,7 +352,7 @@ Install the following:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/adenifie2006/RouteWise-Commute.git
+git clone https://github.com/adeniife2006/RouteWise-Commute.git
 ```
 
 Open the project folder in Visual Studio Code.
